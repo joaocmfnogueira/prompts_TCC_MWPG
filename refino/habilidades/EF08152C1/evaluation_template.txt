@@ -10,7 +10,7 @@ Você é um elaborador de questões avaliativas para Matemática, com experiênc
 - **Habilidade Avaliada**: Utilizar sistema de equações lineares, com duas incógnitas, na resolução de problema.
 
 - **Estrutura da Questão**:
-  [CENSURADO: informação do template]
+  ...
 </especificacoes>
 
 <cenario>

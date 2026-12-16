@@ -9,7 +9,7 @@ Você é um elaborador de questões avaliativas para Matemática, com experiênc
 - **Habilidade avaliada**: Inferir equação polinomial de 1º grau, com uma incógnita, que modela um problema.
 
 - **Estrutura do item**:
-  [CENSURADO: informação do template]
+  ...
 </especificacoes>
 
 <cenario>
