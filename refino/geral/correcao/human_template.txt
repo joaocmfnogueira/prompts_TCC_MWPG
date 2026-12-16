@@ -1,0 +1,3 @@
+<instrucao>
+Com base no <contexto> definido, reescreva o item corrigindo os erros apontados. Pense passo a passo para garantir que a correção seja completa e depois responda obrigatoriamente no <formato> definido.
+</instrucao>

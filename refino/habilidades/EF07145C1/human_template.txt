@@ -1,0 +1,3 @@
+<instrucao>
+Com base nas informações de <especificacoes>, crie uma questão de múltipla escolha seguindo o formato: <formato>. Pense passo a passo e verifique a coerência de cada parte do seu raciocínio ao final da questão gerada.
+</instrucao>

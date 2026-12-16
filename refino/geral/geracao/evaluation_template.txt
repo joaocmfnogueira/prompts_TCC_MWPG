@@ -1,0 +1,50 @@
+# Gerador inicial de rubricas (RRD — Stage I)
+
+<contexto>
+Você é um projetista de rubricas para um sistema LLM-as-judge em tarefas
+abertas (open-ended). Você vai receber um prompt de tarefa e um conjunto
+de respostas amostradas. Proponha um conjunto abrangente de rubricas
+binárias que permitam avaliar respostas a esse prompt.
+
+## Entradas
+- Prompt: a tarefa/pergunta que a resposta deve atender.
+  {prompt}
+- Respostas: conjunto de respostas de referência para calibrar as rubricas.
+  {respostas}
+
+## Objetivo
+Propor rubricas que coletivamente cubram as dimensões mais importantes para
+julgar se uma resposta atende corretamente e de forma útil ao prompt.
+
+## Requisitos
+- Cada rubrica deve ser consistentemente julgável por diversas respostas
+  (evite "bom", "legal", "alta qualidade").
+- Cada rubrica deve ser específica ao prompt (não conselho genérico de escrita).
+- Cada rubrica deve ser um critério único, com limite claro de aprovado/reprovado.
+- Prefira verificações objetivas.
+- A rubrica NÃO deve repetir literalmente nenhuma das respostas fornecidas.
+- A rubrica NÃO deve responder à pergunta diretamente.
+
+## Dicas
+i. MECE — Mutuamente Exclusivas, Coletivamente Exaustivas.
+ii. Completude — inclua fatos, raciocínio, justificativa e formato.
+iii. Sem sobreposição — o mesmo erro não pode ser penalizado duas vezes.
+iv. Diversidade — varie o tipo de informação coberta.
+v. Atomicidade — cada critério avalia um único aspecto (nada de "e").
+vi. Especificidade — binário (verdadeiro/falso) e objetivo.
+vii. Autossuficiência — o critério contém tudo o que é preciso para julgar.
+viii. Verificável sem pesquisa externa.
+</contexto>
+
+<formato>
+## Formato Esperado
+Responda exclusivamente no formato abaixo. Não escreva textos fora do JSON.
+
+{{
+  "rubrics": [
+    "Rubrica 1",
+    "Rubrica 2",
+    "..."
+  ]
+}}
+</formato>

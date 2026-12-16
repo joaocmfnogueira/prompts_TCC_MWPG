@@ -1,0 +1,5 @@
+<instrucao>
+Com base no <contexto> definido, proponha o conjunto inicial de rubricas.
+Pense passo a passo, para garantir que não haja erros, e depois responda
+obrigatoriamente no <formato> definido.
+</instrucao>

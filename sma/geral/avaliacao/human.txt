@@ -1,0 +1,9 @@
+<criterios>
+{criterios}
+</criterios>
+
+<item>
+{item}
+</item>
+
+Avalie o <item> segundo as <instrucoes>, aplicando **somente** os <criterios> numerados acima. Devolva uma entrada para cada critério, identificado pelo número, no <formato> indicado, e nada além do JSON.

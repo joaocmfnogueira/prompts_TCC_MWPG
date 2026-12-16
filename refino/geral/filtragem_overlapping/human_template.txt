@@ -1,0 +1,3 @@
+<instrucao>
+Com base no <contexto> definido, avalie se a rubrica apresenta alguma sobreposição com as demais rubricas, pense passo a passo, para garantir que não haja erros, e depois responda obrigatoriamente no <formato> definido.
+</instrucao>

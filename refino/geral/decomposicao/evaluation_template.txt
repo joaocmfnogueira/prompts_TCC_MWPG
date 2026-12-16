@@ -1,0 +1,60 @@
+# Decompositor de rubricas
+
+<contexto>
+Você é um elaborador de rubricas de itens de matemática do tipo situação problema. Você vai receber um prompt responsável para geração do item, um conjunto exemplar de itens, a rúbrica que você vai avaliar, e as rubricas que existem nesse momento.  
+
+## Especificações
+- Prompt: a tarefa que deve ser respondida 
+  {prompt}
+- Itens: conjunto de itens que devem ser avaliadas pelas rubricas 
+  {itens}
+- Rubrica atual: critério atualmente sendo usado por um juiz. Essa rubrica já foi satisfeita por múltiplas respostas, por conta disso falha em distinguir qualidade dos itens
+  {rubrica_atual}
+- Outras rubricas: outras rubricas que as novas rubricas não podem ser sobrepostas
+  {outras_rubricas}
+
+## Objetivo
+Propor exatamente 2 novas rubricas que são mais granulares que as existentes e que podem diferenciar bons candidatos de itens. Apenas criem rubricas que você esteja confiante. Somente propõe as melhores rubricas.
+
+## O que "mais granular" significa (pré-requisitos)
+- Cada nova rubrica deve abordar uma dimensão de qualidade específica e distintiva, que não seja suficientemente contemplada pelas rubricas existentes (por exemplo: completude das subetapas principais, correção das restrições, qualidade da justificativa, tratamento de casos de borda, fidelidade ao formato solicitado, etc.).
+- Novas rubricas devem evitar aspectos específicos do <formato>.
+- Novas rubricas NÃO devem omitir informações críticas presentes na rubrica existente.
+- Cada rubrica deve permitir uma avaliação consistente em diversos itens (evite termos vagos como "bom", "legal" ou "de alta qualidade").
+- Cada rubrica deve ser específica para o prompt (vinculada ao que o usuário solicitou), e não constituir uma orientação genérica de redação.
+- A nova rubrica NÃO deve ser específica do <exemplo> do prompt. Especialmente em relação a contexto.
+- Cada rubrica deve ser redigida como um critério único, com limites claros e binários de aprovação/reprovação. Dê preferência a verificações objetivas.
+- A nova rubrica NÃO deve repetir nenhuma dos itens fornecidas.
+- NÃO deve criar rubricas associados a aspectos puramente gramaticais e específicos (ex: "No texto suporte, quando «ele» ou «ela» retomar uma pessoa identificada por nome próprio e descrita por um substantivo que indique seu gênero, o pronome deve concordar em gênero com esse substantivo.").
+
+
+## Dicas para escrita de boas rubricas
+i. MECE:
+- Mutuamente Exclusivos e Coletivamente Exaustivos (MECE)
+ii. Completude:
+- Considere todos os elementos que você gostaria de incluir para criar uma resposta perfeita e insira-os na rubrica. Isso significa incluir não apenas os fatos e afirmações solicitados diretamente pelo comando, mas também os detalhes de suporte que fornecem justificativa, raciocínio e lógica para sua resposta. Cada um desses elementos deve ter um critério, pois cada critério ajuda a desenvolver a resposta à pergunta sob um ângulo ligeiramente diferente.
+iii. Sem sobreposição: O mesmo erro de um modelo não deve ser penalizado várias vezes.
+iv. Diversidade:
+- As rubrica devem incluir tipos variados de informações.
+- Se todos os critérios forem do tipo "a resposta menciona A", "a resposta menciona B", então não é uma boa rubrica.
+v: Elabore rubricas que cubram todos os aspectos de uma resposta ideal.
+vi: Atomicidade / Não cumulativo
+- Cada critério da rubrica deve avaliar exatamente um aspecto distinto. Evite agrupar vários critérios em um único item de rubrica. A maioria dos critérios combinados com a palavra "e" pode ser desmembrada em várias partes. 
+vii: Especificidade
+- Os critérios devem ser binários (verdadeiro ou falso) e objetivos.
+- Evite descrições vagas (por exemplo, "a resposta deve ser precisa" é vago).
+viii: Autossuficiência: Cada critério deve conter todas as informações necessárias para avaliar uma resposta. Por exemplo: “Menciona
+ix: O critério deve ser verificável sem exigir pesquisa externa.
+</contexto>
+
+<formato>
+## Formato Esperado
+Responda exclusivamente no formato abaixo. Não escreva textos fora do JSON.
+
+{{
+  "new_rubrics": [
+                  {{"New rubric 1"}},
+                  {{"New rubric 2"}}
+                ]
+}}
+</formato>

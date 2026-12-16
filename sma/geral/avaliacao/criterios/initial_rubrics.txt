@@ -1,0 +1,12 @@
+# Rubricas iniciais construídas com base na literatura
+Corretude gramatical, semântica e linguística: o item deve apresentar um texto correto dentro desses parâmetros.
+Clareza, compreensibilidade e adequação de complexidade linguística para o público-alvo: o item deve apresentar um texto adequado que poderia ser lido, compreendido e interpretado pelos estudantes que são público-alvo dele.
+Solvabilidade geral: o item deve possuir solução matemática.
+Solvabilidade para o público-alvo: o item deveria poder ser resolvido pelos estudantes que são público-alvo dele.
+Corretude do gabarito: o gabarito deve estar correto.
+As alternativas devem manter paralelismo entre elas: não deve existir uma alternativa que se destaque por conta do tamanho, estrutura sintática ou conteúdo presente nela.
+Os distratores devem ser plausíveis: devem explorar os erros comuns dos usuários, seguindo [CENSURADO: informação do template].
+Alinhamento pedagógico entre o item e a habilidade que se pretende avaliar: o item deve estar associado a somente uma habilidade e somente à habilidade presente no prompt de geração.
+Completude/suficiência de informações: o item deve apresentar informações suficientes para resolver o problema.
+Verbosidade: o item não deve apresentar excesso de informação irrelevante para a resolução.
+Os itens devem apresentar o contexto do item de forma fluída, seguindo uma narrativa.

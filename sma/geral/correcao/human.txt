@@ -1,0 +1,9 @@
+<item>
+{item}
+</item>
+
+<instrucoes_correcao>
+{instrucoes_correcao}
+</instrucoes_correcao>
+
+Ajuste o <item> aplicando apenas as <instrucoes_correcao>, conforme as <regras> e as <especificacoes>. Retorne somente o JSON do item corrigido, no <formato>.
